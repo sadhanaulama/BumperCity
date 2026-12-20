@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <!-- Android 7.0 predates this public root. Scope it to the app's public resources. -->
+    <domain-config>
+        <domain includeSubdomains="false">v3.football.api-sports.io</domain>
+        <domain includeSubdomains="false">media.api-sports.io</domain>
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="@raw/isrg_root_x1" />
+        </trust-anchors>
+    </domain-config>
+</network-security-config>
