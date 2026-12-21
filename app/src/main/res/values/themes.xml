@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.BumperCity" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/bumper_blue</item>
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <style name="Theme.BumperCity.Reading" parent="Theme.BumperCity">
+        <!-- Hide the bars through the insets controller so adjustResize stays effective. -->
+        <item name="android:windowFullscreen">false</item>
+    </style>
+</resources>
