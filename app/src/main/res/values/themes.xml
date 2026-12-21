@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.BumperCity.Base" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/bumper_blue</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+    <style name="Theme.BumperCity" parent="Theme.BumperCity.Base" />
+</resources>
