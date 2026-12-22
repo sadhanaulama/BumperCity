@@ -13,8 +13,8 @@ android {
         applicationId = "com.ntrwxqzk.bumperboatlagoon"
         minSdk = 24
         targetSdk = 37
-        versionCode = 25
-        versionName = "2.5"
+        versionCode = 26
+        versionName = "2.6"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
