@@ -173,7 +173,7 @@ private fun BumperCityApp(openPolicy: () -> Unit) {
                         onClick = openPolicy,
                         icon = { PrivacyShield() },
                         label = {
-                            Text("Privacy Policy", fontWeight = FontWeight.Medium, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                            Text("Privacy", fontWeight = FontWeight.Medium, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         },
                         colors = NavigationBarItemDefaults.colors(unselectedTextColor = Muted),
                     )
