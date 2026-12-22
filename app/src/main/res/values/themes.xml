@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.BumperCity.Base" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/bumper_blue</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+    <style name="Theme.BumperCity" parent="Theme.BumperCity.Base">
+        <item name="android:windowBackground">@drawable/launch_window</item>
+    </style>
+    <style name="Theme.BumperCity.Entry" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#302938</item>
+        <item name="android:colorAccent">#E8BD77</item>
+    </style>
+    <color name="portal_background">#FFFFFF</color>
+    <color name="portal_progress">#000000</color>
+    <style name="PortalAnimation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/portal_fade_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/portal_fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/portal_fade_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/portal_fade_out</item>
+    </style>
+
+    <style name="Theme.BumperCity.Portal" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/portal_background</item>
+        <item name="android:statusBarColor">@color/portal_background</item>
+        <item name="android:navigationBarColor">@color/portal_background</item>
+        <item name="android:windowAnimationStyle">@style/PortalAnimation</item>
+        <item name="android:colorAccent">@color/portal_progress</item>
+    </style>
+</resources>
